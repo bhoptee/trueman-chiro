@@ -26,8 +26,12 @@ sections:
     subtitle: ""
     features:
       - type: feature_item
-        content: The clinic is closed from 19th Dec-3rd Jan, opening Mon 4th Jan. Merry
-          Christmas & a Happy New Year from The Vantage Clinic
+        content: >-
+          The clinic is closed from 19th Dec- 3rd Jan, re-opening Monday 4th
+          Jan. 
+
+
+          Merry Christmas & a Happy New Year from The Vantage Clinic
         image: /images/3-christmas-tree-decorated-with-ornaments-public-space.png
   - type: section_features
     title: ""
