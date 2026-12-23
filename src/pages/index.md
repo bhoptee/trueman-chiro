@@ -28,7 +28,7 @@ sections:
       - type: feature_item
         content: >-
           The clinic is closed from 19th Dec- 3rd Jan, re-opening Monday 4th
-          Jan. 
+          Jan. Online booking for the New Year is available. 
 
 
           Merry Christmas & a Happy New Year from The Vantage Clinic
