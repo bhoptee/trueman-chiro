@@ -31,7 +31,7 @@ sections:
           Jan. Online booking for the New Year is available. 
 
 
-          Merry Christmas & a Happy New Year from The Vantage Clinic
+          Merry Christmas & a Happy New Year from The Vantage Clinic.
         image: /images/3-christmas-tree-decorated-with-ornaments-public-space.png
   - type: section_features
     title: ""
